@@ -1,3 +1,5 @@
+[![CodeQL](https://github.com/zopencommunity/libgpgerrorport/actions/workflows/codeql.yml/badge.svg)](https://github.com/zopencommunity/libgpgerrorport/actions/workflows/codeql.yml)
+
 [![Automatic version updates](https://github.com/ZOSOpenTools/libgpgerrorport/actions/workflows/bump.yml/badge.svg)](https://github.com/ZOSOpenTools/libgpgerrorport/actions/workflows/bump.yml)
 
 # Libgpgerror
